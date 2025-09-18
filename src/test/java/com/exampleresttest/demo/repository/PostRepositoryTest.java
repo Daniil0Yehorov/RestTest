@@ -1,4 +1,4 @@
-package com.exampleresttest.demo;
+package com.exampleresttest.demo.repository;
 
 import com.exampleresttest.model.Post;
 import com.exampleresttest.repository.PostRepository;
@@ -13,7 +13,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 //Jpa repository test
 @DataJpaTest
-@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.ANY)
 class PostRepositoryTest {
 
     @Autowired
